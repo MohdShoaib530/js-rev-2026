@@ -25,3 +25,6 @@ for (let i = 1; i < 20; i++) {
   }
   console.log(`for i - ${i} `);
 }
+
+const height = parseInt("1");
+console.log("height", height);

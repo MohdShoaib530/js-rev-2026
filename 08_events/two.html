@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 class="hello">Hello Everyone</h1>
+    <button type="button" id="stop">stop</button>
+  </body>
+  <script>
+    const changePara = function () {
+      document.querySelector(".hello").innerHTML = "text changed";
+    };
+    const setTime = setTimeout(changePara, 4000);
+    document.querySelector("#stop").addEventListener("click", function () {
+      clearTimeout(setTime);
+    });
+  </script>
+</html>

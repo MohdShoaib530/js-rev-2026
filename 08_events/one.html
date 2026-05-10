@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: #414141;
+        color: aliceblue;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Amazing image</h2>
+    <div>
+      <ul id="images">
+        <li>
+          <img
+            width="200px"
+            id="photoshop"
+            src="https://images.pexels.com/photos/3561339/pexels-photo-3561339.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load"
+            alt="photoshop"
+          />
+        </li>
+        <li>
+          <img
+            width="200px"
+            id="japan"
+            src="https://images.pexels.com/photos/3532553/pexels-photo-3532553.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load"
+            alt=""
+          />
+        </li>
+        <li>
+          <img
+            width="200px"
+            id="river"
+            src="https://images.pexels.com/photos/3532551/pexels-photo-3532551.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load"
+            alt=""
+          />
+        </li>
+        <li>
+          <img
+            width="200px"
+            id="owl"
+            src="https://images.pexels.com/photos/3532552/pexels-photo-3532552.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load"
+            alt=""
+          />
+        </li>
+        <li>
+          <img
+            width="200px"
+            id="prayer"
+            src="https://images.pexels.com/photos/2522671/pexels-photo-2522671.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load"
+            alt=""
+          />
+        </li>
+        <li>
+          <a style="color: aliceblue" href="https://google.com" id="google"
+            >Google</a
+          >
+        </li>
+      </ul>
+      <input type="text" name="" id="" placeholder="input" />
+    </div>
+  </body>
+  <script>
+    // document.getElementById("owl").onclick = function () {
+    //   alert("hello this is an owl");
+    // };
+
+    /*  document.getElementById("owl").addEventListener(
+      "click",
+      function (e) {
+        console.log(e);
+      },
+      false,
+    ); */
+
+    // type, timestamp, preventDefault
+    // target, toElement, srcElement, currentTarget
+    // clientx, clienty, shiftkey, keycode
+    // eventPropagation (eventBubbling, eventCapturing)
+
+    document.getElementById("images").addEventListener(
+      "click",
+      function (e) {
+        console.log("inside ul clicked");
+      },
+      false,
+    );
+    document.getElementById("owl").addEventListener(
+      "click",
+      function (e) {
+        console.log("owl clicked");
+        // e.stopPropagation();
+      },
+      false,
+    );
+    document.getElementById("prayer").addEventListener(
+      "click",
+      function (e) {
+        console.log("prayer clicked");
+        // e.stopPropagation();
+      },
+      false,
+    );
+
+    /* document.getElementById("google").addEventListener("click", function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      console.log("hello google");
+    }); */
+
+    /* document.getElementById("images").addEventListener(
+      "click",
+      function (e) {
+        // console.log(e.target.classList);
+        console.log(e.clientX, e.clientY);
+        const removeIt = e.target.parentNode;
+        if (e.target.tagName === "IMG") {
+          removeIt.parentNode.removeChild(removeIt);
+        }
+        removeIt.remove();
+      },
+      false,
+    ); */
+    /* document.querySelector("input").addEventListener("change", function (e) {
+      console.log(e.target.value);
+    }); */
+    /* form.addEventListener("submit", function () {
+      e.preventDefault();
+      console.log(e.target);
+    }); */
+    /*  document.addEventListener("keydown", (e) => {
+      console.log(e.target.dataset.id);
+    }); */
+
+    /* document.querySelector("#images").addEventListener("click", function (e) {
+      console.log(e.type);
+    }); */
+    /*  document.addEventListener("click", function (e) {
+      const dot = document.createElement("div");
+
+      dot.style.position = "absolute";
+      dot.style.left = e.clientX + "px";
+      dot.style.top = e.clientY + "px";
+      dot.style.width = "20px";
+      dot.style.height = "20px";
+      dot.style.borderRadius = "50%";
+      dot.style.backgroundColor = "green";
+      document.body.appendChild(dot);
+    }); */
+    /* document.addEventListener("keydown", function (e) {
+      console.log(e.shiftKey);
+    }); */
+  </script>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="parent">
+      <ul class="language">
+        <li>javascript</li>
+      </ul>
+    </div>
+  </body>
+  <script>
+    function addLand(language) {
+      const li = document.createElement("li");
+      li.innerHTML = language;
+      document.querySelector(".language").appendChild(li);
+    }
+    addLand("python");
+
+    function addOptiLang(language) {
+      const li = document.createElement("li");
+      li.appendChild(document.createTextNode(language));
+      document.querySelector(".language").appendChild(li);
+    }
+    addOptiLang("js");
+
+    // edit
+
+    const secondChile = document.querySelector("li:nth-child(2)");
+    const li = document.createElement("li");
+    li.textContent = "hello";
+    secondChile.replaceWith(li);
+
+    const removing = document.querySelector("li:last-child").remove();
+    removing.remove();
+  </script>
+</html>
